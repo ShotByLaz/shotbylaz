@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShotByLaz | Photography</title>
+  <meta name="description" content="ShotByLaz photography — football, portraits, birthdays, chauffers and events across London.">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #fff;
+      color: #111;
+    }
+
+    nav {
+      display: flex;
+      justify-content: flex-end;
+      padding: 25px 6%;
+    }
+
+    nav a {
+      color: #111;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: bold;
+      letter-spacing: 1.5px;
+      border-bottom: 1px solid #111;
+      padding-bottom: 5px;
+    }
+
+    .hero {
+      min-height: 65vh;
+      display: flex;
+      align-items: center;
+      padding: 40px 6%;
+    }
+
+    .hero h1 {
+      font-size: clamp(65px, 15vw, 190px);
+      letter-spacing: -0.09em;
+      line-height: 0.85;
+      font-weight: 900;
+      overflow-wrap: anywhere;
+    }
+
+    .intro {
+      padding: 50px 6% 80px;
+      max-width: 850px;
+    }
+
+    .intro p {
+      font-size: clamp(20px, 3vw, 30px);
+      line-height: 1.4;
+    }
+
+    .section-heading {
+      padding: 30px 6%;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(35px, 6vw, 65px);
+      letter-spacing: -3px;
+    }
+
+    .section-heading span {
+      font-size: 12px;
+      color: #777;
+    }
+
+    .photo-grid {
+      padding: 0 6% 100px;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 25px;
+      align-items: start;
+    }
+
+    .photo {
+      margin-bottom: 35px;
+    }
+
+    .photo img {
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+      background: #eee;
+    }
+
+    .photo p {
+      font-size: 13px;
+      color: #666;
+      margin-top: 10px;
+    }
+
+    .column:nth-child(2) {
+      padding-top: 100px;
+    }
+
+    .gallery {
+      padding: 0 6% 100px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .gallery img {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      background: #eee;
+      cursor: pointer;
+      transition: opacity 0.2s;
+    }
+
+    .gallery img:hover {
+      opacity: 0.8;
+    }
+
+    .contact {
+      padding: 80px 6%;
+      border-top: 1px solid #eee;
+    }
+
+    .contact h2 {
+      font-size: clamp(40px, 8vw, 90px);
+      letter-spacing: -5px;
+      margin-bottom: 20px;
+    }
+
+    .contact p {
+      color: #666;
+      margin-bottom: 25px;
+    }
+
+    .contact a {
+      display: inline-block;
+      color: white;
+      background: #111;
+      padding: 16px 25px;
+      text-decoration: none;
+      font-size: 13px;
+      letter-spacing: 1px;
+    }
+
+    footer {
+      border-top: 1px solid #eee;
+      padding: 30px 6%;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+      font-size: 12px;
+    }
+
+    footer a {
+      color: #111;
+      text-decoration: none;
+      margin-left: 15px;
+    }
+
+    @media (max-width: 650px) {
+      .hero {
+        min-height: 50vh;
+      }
+
+      .photo-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .column:nth-child(2) {
+        padding-top: 0;
+      }
+
+      .gallery {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .contact h2 {
+        letter-spacing: -2px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdFMsjCEd_uugIcqHi85t81PBDfEvMGlAMcnkxqsBFwDYP0bw/viewform?usp=dialog" target="_blank" rel="noopener noreferrer">
+      CONTACT US ↗
+    </a>
+  </nav>
+
+  <header class="hero">
+    <h1>SHOTBYLAZ</h1> 
+  </header>
+
+  <section class="intro">
+    <p>
+      <!-- Replace this with your own introduction when ready. -->
+      16 year old photographer based in West London.
+    </p>
+  </section>
+
+  <section>
+    <div class="section-heading">
+      <h2>Selected work.</h2>
+      <span>A few favourites</span>
+    </div>
+
+    <div class="photo-grid">
+      <div class="column">
+        <div class="photo">
+          <img src="https://cdn.discordapp.com/attachments/1573432761157423184/1577799538347999283/IMG_2665.jpg?ex=6b11dfd4&is=6b108e54&hm=26359b007fc5eee3ec057983b1bf750ac68c13c9391e940b56b118d86326fe32&" alt="Football match">
+          <p>Matchday ⚽</p>
+        </div>
+        <div class="photo">
+          <img src="https://media.discordapp.net/attachments/1573432761157423184/1577799538599792720/IMG_1059.jpg?ex=6b11dfd4&is=6b108e54&hm=ce05bd42e21f4e4e4204b129587629f64651fc16f89bcb0dba972f7c9f790721&format=webp&width=427&height=640" alt="Birthday celebration">
+          <p>Birthday </p>
+        </div>
+      </div>
+
+      <div class="column">
+        <div class="photo">
+          <img src="https://media.discordapp.net/attachments/1573432761157423184/1577799539824267365/IMG_0679.jpg?ex=6b11dfd4&is=6b108e54&hm=f719ebf27d2392a0f9cd648020f1d3ce3277abd758956cd5f40a8ed77bb05a5e&format=webp&width=427&height=640" alt="Portrait photography">
+          <p>Portraits.</p>
+        </div>
+        <div class="photo">
+          <img src="https://media.discordapp.net/attachments/1573432761157423184/1577799540084318218/IMG_0362.jpg?ex=6b11dfd4&is=6b108e54&hm=f6df47fae04083ba4a8f0bef3106116e8bb730d1106dc77d8feea8cd750449d2&format=webp&width=427&height=640" alt="Event photography">
+          <p>Details.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-heading">
+      <h2>Gallery.</h2>
+      <span>More moments, more memories</span>
+    </div>
+
+    <div class="gallery">
+      <img src="https://media.discordapp.net/attachments/1573432761157423184/1577805500672774144/IMG_0787.jpg?ex=6b11e561&is=6b1093e1&hm=56e79edc8ea277663798e486a6b0ab4c0bce5dbdb79e455e68352fe52e800361&format=webp&width=512&height=768" alt="Football photography">
+      <img src="https://media.discordapp.net/attachments/1573432761157423184/1577803742399701174/IMG_1923.jpg?ex=6b11e3be&is=6b10923e&hm=1ae0d689d2a60a26d265e5ad423c059281f6975a27777ea061129f8b0c5a6551&format=webp&width=427&height=640" alt="Chauffeur photography">
+<img src="https://media.discordapp.net/attachments/1573432761157423184/1577803740822376639/IMG_1009.jpg?ex=6b11e3bd&is=6b10923d&hm=f8f52e469802b2e2a96310d93cd574661762982460c232bb4ef3624c7295faac&format=webp&width=427&height=640" alt="Portrait photography">
+      <img src="https://media.discordapp.net/attachments/1573432761157423184/1577803741136953425/IMG_1670.jpg?ex=6b11e3be&is=6b10923e&hm=bf627ea17512d75ffbc85e5dc9f4ae64fe6b50a00219034571f71ac818896f3b&format=webp&width=427&height=640" alt="Portrait">
+      <img src="https://media.discordapp.net/attachments/1573432761157423184/1577803741464101066/IMG_0656.jpg?ex=6b11e3be&is=6b10923e&hm=40fc92100aada835d0f42db59feb0475e95e6514807f414889f8c2f388889cbb&format=webp&width=427&height=640" alt="Group Flicks">
+      <img src="https://media.discordapp.net/attachments/1573432761157423184/1577803741820882954/IMG_0299.jpg?ex=6b11e3be&is=6b10923e&hm=a521d4efdb0935922f06288b26f530c18a5cc6e09d61f452f1c345300d62ba3d&format=webp&width=427&height=640" alt="Portrait photography">
+    </div>
+  </section>
+
+  <section class="contact">
+    <h2>Got a shoot in mind?</h2>
+    <p>Every shoot is different. Get in touch for a quote.</p>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdFMsjCEd_uugIcqHi85t81PBDfEvMGlAMcnkxqsBFwDYP0bw/viewform?usp=dialog" target="_blank" rel="noopener noreferrer">
+      BOOK A SHOOT ↗
+    </a>
+  </section>
+
+  <footer>
+    <strong>SHOTBYLAZ © 2026</strong>
+    <div>
+      <a href="https://www.instagram.com/shotbylaz_/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://www.tiktok.com/@shotbylaz_" target="_blank" rel="noopener noreferrer">TikTok</a>
+      <a href="https://www.snapchat.com/add/shotbylaz" target="_blank" rel="noopener noreferrer">Snapchat</a>
+    </div>
+  </footer>
+
+</body>
+</html>

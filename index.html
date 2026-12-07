@@ -82,13 +82,24 @@
     }
 
     .photo-grid {
-      padding: 0 6% 100px;
-      display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
-      gap: 25px;
-      align-items: start;
-    }
+  padding: 0 6% 100px;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 25px;
+  align-items: start;
+  width: 100%;
+}
 
+.column {
+  min-width: 0;
+}
+
+.photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
     .photo {
       margin-bottom: 35px;
     }
@@ -225,7 +236,7 @@
     <div class="photo-grid">
       <div class="column">
         <div class="photo">
-          <img src="hPhotos/Photo 3 Footballer.jpg" alt="Football match">
+          <img src="Photos/Photo 3 Footballer.jpg" alt="Football match">
           <p>Football Shoot</p>
         </div>
       </div>
